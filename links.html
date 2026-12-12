@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ink ZAYUKI — Official Links, Wallpapers &amp; Anime Lore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0c12;
+      --panel: #141620;
+      --panel-2: #1b1e2c;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #dc2626;
+      --gold: #facc15;
+      --border: rgba(255, 255, 255, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 20% 0%, rgba(220, 38, 38, 0.18), transparent 46%),
+        radial-gradient(circle at 85% 95%, rgba(56, 189, 248, 0.14), transparent 44%),
+        var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      padding: 28px 16px 48px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .hero {
+      text-align: center;
+      padding: 28px 20px;
+      background: var(--panel);
+      border: 2px solid #ffffff;
+      box-shadow: 7px 7px 0 var(--accent);
+      margin-bottom: 24px;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-family: 'Chakra Petch', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0;
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 34px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .sub { color: var(--muted); font-size: 14px; margin: 6px 0 18px; }
+    .social-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      background: var(--panel-2);
+      border: 1.5px solid var(--border);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      transition: transform .12s ease, border-color .12s ease;
+    }
+    .chip.primary { background: var(--accent); border-color: #fff; }
+    .chip:hover { transform: translateY(-2px); border-color: #fff; }
+
+    .section-title {
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 14px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 26px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-title::after { content: ''; flex: 1; height: 2px; background: var(--border); }
+
+    .card {
+      background: var(--panel);
+      border: 2px solid #fff;
+      box-shadow: 6px 6px 0 #050508;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+    .drop-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .drop-head h2 { margin: 0; font-size: 20px; }
+    .price-pill {
+      background: var(--gold);
+      color: #111;
+      font-family: 'Chakra Petch', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 3px 10px;
+    }
+    .desc { color: var(--muted); font-size: 14px; margin: 8px 0 16px; }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .preview-grid img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border: 1.5px solid rgba(255,255,255,0.28);
+      display: block;
+    }
+    @media (max-width: 520px) {
+      .preview-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 13px 18px;
+      font-family: 'Chakra Petch', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 2px solid #fff;
+      cursor: pointer;
+    }
+    .btn-accent { background: var(--accent); color: #fff; box-shadow: 4px 4px 0 #000; }
+    .btn-dark { background: var(--panel-2); color: #fff; }
+    .btn:hover { filter: brightness(1.08); }
+
+    .link-list { display: grid; gap: 10px; }
+    .link-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--panel);
+      border: 1.5px solid var(--border);
+      color: #fff;
+      text-decoration: none;
+      transition: border-color .12s ease, transform .12s ease;
+    }
+    .link-item:hover { border-color: var(--accent); transform: translateX(3px); }
+    .link-item strong { display: block; font-size: 15px; }
+    .link-item span { display: block; font-size: 12px; color: var(--muted); }
+    .arrow { font-family: 'Chakra Petch', sans-serif; color: var(--gold); font-weight: 700; font-size: 18px; }
+
+    .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+    footer { text-align: center; margin-top: 32px; font-size: 12px; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="tag">Official Creator Hub</div>
+      <h1>Ink ZAYUKI</h1>
+      <p class="sub">Stories Beyond the Frame &mdash; Animated Manga Panel Anime Lore</p>
+      <div class="social-row">
+        <a class="chip primary" href="https://www.youtube.com/@InkZAYUKI?sub_confirmation=1" rel="noopener noreferrer">Subscribe on YouTube</a>
+        <a class="chip" href="https://www.instagram.com/inkzayuki/" rel="noopener noreferrer">Instagram @inkzayuki</a>
+        <a class="chip" href="https://www.facebook.com/1485213414682078" rel="noopener noreferrer">Facebook Page</a>
+      </div>
+    </header>
+
+    <div class="section-title">Featured Digital Drop</div>
+    <section class="card">
+      <div class="drop-head">
+        <h2>Anime Lore Wallpaper Pack Vol. 1</h2>
+        <span class="price-pill" id="packPrice">$4 · 8 HD PNGs</span>
+      </div>
+      <p class="desc">
+        4 custom widescreen desktop (1920&times;1080) + 4 clock-friendly phone lockscreen (1080&times;1920) PNG wallpapers inspired by Jujutsu Kaisen, Attack on Titan, Demon Slayer &amp; Naruto &mdash; clean artwork with zero watermarks.
+      </p>
+      <div class="preview-grid">
+        <img src="./assets/preview-jjk.jpg" alt="Jujutsu Kaisen style lockscreen preview" />
+        <img src="./assets/preview-aot.jpg" alt="Attack on Titan style lockscreen preview" />
+        <img src="./assets/preview-kny.jpg" alt="Demon Slayer style lockscreen preview" />
+        <img src="./assets/preview-nar.jpg" alt="Naruto style lockscreen preview" />
+      </div>
+      <a class="btn btn-accent" id="wallpaperBtn" href="mailto:moarman156.a@gmail.com?subject=InkZAYUKI%20Wallpaper%20Pack%20Vol.%201" rel="noopener noreferrer">Get Wallpaper Pack Vol. 1</a>
+      <p class="note" id="storeStatus"></p>
+    </section>
+
+    <div class="section-title">Binge All 4 Lore Playlists</div>
+    <div class="link-list">
+      <a class="link-item" href="https://www.youtube.com/playlist?list=PLF3MJBoxRmqk" rel="noopener noreferrer">
+        <div>
+          <strong>Jujutsu Kaisen Lore (Complete Series)</strong>
+          <span>11 Shorts + Full Lore Marathon</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <a class="link-item" href="https://www.youtube.com/playlist?list=PLZzCD28-_JU4" rel="noopener noreferrer">
+        <div>
+          <strong>Attack on Titan Lore (Complete Series)</strong>
+          <span>10 Shorts + Full Lore Marathon</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <a class="link-item" href="https://www.youtube.com/playlist?list=PLF0xh93tUUsc" rel="noopener noreferrer">
+        <div>
+          <strong>Demon Slayer Lore (Complete Series)</strong>
+          <span>10 Shorts + Full Lore Marathon</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <a class="link-item" href="https://www.youtube.com/playlist?list=PLO-FJc7qdbJE" rel="noopener noreferrer">
+        <div>
+          <strong>Naruto &amp; Shippuden Lore (Complete Series)</strong>
+          <span>10 Shorts + Full Lore Marathon</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="section-title">Recommended Manga &amp; Gear Shelf</div>
+    <div class="link-list" id="gearList"></div>
+    <p class="note" id="affiliateNote">Browse popular volumes for each featured series on Amazon.</p>
+
+    <div class="section-title">Work With Us / Custom Shorts</div>
+    <section class="card">
+      <div class="drop-head">
+        <h2>Done-For-You Faceless Shorts &amp; Marathons</h2>
+        <span class="price-pill">Creator Services</span>
+      </div>
+      <p class="desc">
+        Need animated manga-panel Shorts, AI narration, custom key-art thumbnails, or 16:9 compilation videos for your own channel or brand? Reach out directly for package rates.
+      </p>
+      <a class="btn btn-dark" href="mailto:moarman156.a@gmail.com?subject=Custom%20Faceless%20Video%20Production%20Inquiry">Request Custom Video Pack</a>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Ink ZAYUKI &middot; <a href="./index.html">App Info</a> &middot; <a href="./privacy.html">Privacy Policy</a></p>
+    </footer>
+  </div>
+
+  <script>
+    // Single-spot monetization config — paste your Gumroad/Ko-fi URL & Amazon Associates tag anytime:
+    const LINKS_CONFIG = {
+      wallpaperStoreUrl: "", // e.g. "https://inkzayuki.gumroad.com/l/anime-wallpapers-vol1"
+      amazonTag: "", // e.g. "inkzayuki-20"
+    };
+
+    const wpBtn = document.getElementById('wallpaperBtn');
+    const storeStatus = document.getElementById('storeStatus');
+    if (LINKS_CONFIG.wallpaperStoreUrl) {
+      wpBtn.href = LINKS_CONFIG.wallpaperStoreUrl;
+      wpBtn.textContent = 'Download Wallpaper Pack Vol. 1';
+      storeStatus.textContent = 'Instant digital download (Desktop 1920x1080 + Mobile 1080x1920 PNGs).';
+    } else {
+      storeStatus.textContent = 'Direct store checkout link launching soon — email/DM for early pack access.';
+    }
+
+    const gearItems = [
+      { title: 'Jujutsu Kaisen Manga Series', sub: 'Explore original manga volumes on Amazon', q: 'Jujutsu+Kaisen+Manga+Box+Set' },
+      { title: 'Attack on Titan Manga Collections', sub: 'Omnibus & Colossal Edition volumes', q: 'Attack+on+Titan+Manga+Box+Set' },
+      { title: 'Demon Slayer Complete Box Set', sub: 'Full 23-volume manga collection', q: 'Demon+Slayer+Complete+Box+Set' },
+      { title: 'Naruto Manga Box Sets', sub: 'Classic & Shippuden collector sets', q: 'Naruto+Manga+Box+Set' },
+    ];
+    const gearList = document.getElementById('gearList');
+    const affNote = document.getElementById('affiliateNote');
+    if (LINKS_CONFIG.amazonTag) {
+      affNote.textContent = 'Disclosure: As an Amazon Associate, Ink ZAYUKI earns from qualifying purchases at no extra cost to you.';
+    }
+    gearItems.forEach((g) => {
+      const a = document.createElement('a');
+      a.className = 'link-item';
+      a.rel = 'noopener noreferrer';
+      a.href = 'https://www.amazon.com/s?k=' + g.q + (LINKS_CONFIG.amazonTag ? '&tag=' + encodeURIComponent(LINKS_CONFIG.amazonTag) : '');
+      a.innerHTML = '<div><strong>' + g.title + '</strong><span>' + g.sub + '</span></div><span class="arrow">&rarr;</span>';
+      gearList.appendChild(a);
+    });
+  </script>
+</body>
+</html>
