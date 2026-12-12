@@ -16,6 +16,7 @@
       --muted: #94a3b8;
       --accent: #dc2626;
       --gold: #facc15;
+      --cyan: #38bdf8;
       --border: rgba(255, 255, 255, 0.14);
     }
     * { box-sizing: border-box; }
@@ -97,6 +98,7 @@
       padding: 22px;
       margin-bottom: 18px;
     }
+    .card.highlight { box-shadow: 6px 6px 0 var(--gold); }
     .drop-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
     .drop-head h2 { margin: 0; font-size: 20px; }
     .price-pill {
@@ -106,8 +108,22 @@
       font-weight: 700;
       font-size: 13px;
       padding: 3px 10px;
+      white-space: nowrap;
     }
+    .price-pill.cyan { background: var(--cyan); color: #09111a; }
     .desc { color: var(--muted); font-size: 14px; margin: 8px 0 16px; }
+
+    .wide-preview {
+      margin-bottom: 16px;
+      border: 1.5px solid rgba(255,255,255,0.28);
+      overflow: hidden;
+    }
+    .wide-preview img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
 
     .preview-grid {
       display: grid;
@@ -141,6 +157,7 @@
       cursor: pointer;
     }
     .btn-accent { background: var(--accent); color: #fff; box-shadow: 4px 4px 0 #000; }
+    .btn-gold { background: var(--gold); color: #111; box-shadow: 4px 4px 0 #000; }
     .btn-dark { background: var(--panel-2); color: #fff; }
     .btn:hover { filter: brightness(1.08); }
 
@@ -162,7 +179,7 @@
     .link-item span { display: block; font-size: 12px; color: var(--muted); }
     .arrow { font-family: 'Chakra Petch', sans-serif; color: var(--gold); font-weight: 700; font-size: 18px; }
 
-    .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+    .note { font-size: 12px; color: var(--muted); margin-top: 10px; margin-bottom: 0; }
     footer { text-align: center; margin-top: 32px; font-size: 12px; color: var(--muted); }
     footer a { color: var(--muted); text-decoration: underline; }
   </style>
@@ -176,18 +193,64 @@
       <div class="social-row">
         <a class="chip primary" href="https://www.youtube.com/@InkZAYUKI?sub_confirmation=1" rel="noopener noreferrer">Subscribe on YouTube</a>
         <a class="chip" href="https://www.instagram.com/inkzayuki/" rel="noopener noreferrer">Instagram @inkzayuki</a>
-        <a class="chip" href="https://www.facebook.com/1485213414682078" rel="noopener noreferrer">Facebook Page</a>
+        <a class="chip" href="https://www.facebook.com/inkzayuki" rel="noopener noreferrer">Facebook Page</a>
       </div>
     </header>
 
-    <div class="section-title">Featured Digital Drop</div>
+    <div class="section-title">Free Collector Wallpaper Drop</div>
     <section class="card">
       <div class="drop-head">
-        <h2>Anime Lore Wallpaper Pack Vol. 1</h2>
-        <span class="price-pill" id="packPrice">$4 · 8 HD PNGs</span>
+        <h2>Gojo Hollow Purple Desktop Drop</h2>
+        <span class="price-pill cyan">Free &middot; &#8377;0+ / PWYW</span>
       </div>
       <p class="desc">
-        4 custom widescreen desktop (1920&times;1080) + 4 clock-friendly phone lockscreen (1080&times;1920) PNG wallpapers inspired by Jujutsu Kaisen, Attack on Titan, Demon Slayer &amp; Naruto &mdash; clean artwork with zero watermarks.
+        Grab this widescreen Full HD (1920&times;1080) Gojo Hollow Purple desktop PNG free or pay what you want to support upcoming animated manga lore Shorts &mdash; zero watermarks.
+      </p>
+      <div class="wide-preview">
+        <img src="./assets/preview-vol3-gojo.jpg" alt="Gojo Hollow Purple widescreen desktop preview" />
+      </div>
+      <a class="btn btn-gold store-cta" data-pack="vol3" data-subject="Gojo Hollow Purple Wallpaper Drop" href="mailto:moarman156.a@gmail.com?subject=Gojo%20Hollow%20Purple%20Wallpaper%20Drop" rel="noopener noreferrer">Get Free Wallpaper Drop</a>
+      <p class="note store-note"></p>
+    </section>
+
+    <div class="section-title">Wallpaper Packs &amp; Vault Bundle</div>
+    <section class="card highlight">
+      <div class="drop-head">
+        <h2>Complete Wallpaper Vault (All 17 HD PNGs)</h2>
+        <span class="price-pill">&#8377;199 &middot; $7 Bundle</span>
+      </div>
+      <p class="desc">
+        Everything from Vol. 1 + Vol. 2 + the Gojo Hollow Purple edition together in one ZIP: 5 widescreen desktop wallpapers (1920&times;1080) + 12 clock-friendly phone lockscreens (1080&times;1920). Supports India UPI &amp; global cards.
+      </p>
+      <a class="btn btn-accent store-cta" data-pack="vol4" data-subject="Complete 17-Wallpaper Vault Bundle" href="mailto:moarman156.a@gmail.com?subject=Complete%2017-Wallpaper%20Vault%20Bundle" rel="noopener noreferrer">Unlock All 17 Wallpapers</a>
+      <p class="note store-note"></p>
+    </section>
+
+    <section class="card">
+      <div class="drop-head">
+        <h2>Villains &amp; Legends Phone Pack Vol. 2</h2>
+        <span class="price-pill">&#8377;99 &middot; $4 &middot; 8 Lockscreens</span>
+      </div>
+      <p class="desc">
+        8 brand-new clock-friendly phone lockscreens (1080&times;1920 PNG) featuring Sukuna, Toji, Eren Paths, Rengoku, Akaza, Itachi, Pain &amp; Minato &mdash; clean top-third sky spacing and zero watermarks.
+      </p>
+      <div class="preview-grid">
+        <img src="./assets/preview-vol2-sukuna.jpg" alt="Sukuna Malevolent Shrine lockscreen preview" />
+        <img src="./assets/preview-vol2-rengoku.jpg" alt="Rengoku Flame Dragon lockscreen preview" />
+        <img src="./assets/preview-vol2-eren.jpg" alt="Eren Paths Rumbling lockscreen preview" />
+        <img src="./assets/preview-vol2-itachi.jpg" alt="Itachi Crimson Moon lockscreen preview" />
+      </div>
+      <a class="btn btn-dark store-cta" data-pack="vol2" data-subject="Phone Lockscreen Pack Vol. 2" href="mailto:moarman156.a@gmail.com?subject=Phone%20Lockscreen%20Pack%20Vol.%202" rel="noopener noreferrer">Get Phone Pack Vol. 2</a>
+      <p class="note store-note"></p>
+    </section>
+
+    <section class="card">
+      <div class="drop-head">
+        <h2>Anime Lore Starter Pack Vol. 1</h2>
+        <span class="price-pill">&#8377;99 &middot; $4 &middot; 8 HD PNGs</span>
+      </div>
+      <p class="desc">
+        4 widescreen desktop (1920&times;1080) + 4 phone lockscreens (1080&times;1920) inspired by Jujutsu Kaisen, Attack on Titan, Demon Slayer &amp; Naruto &mdash; clean artwork with zero watermarks.
       </p>
       <div class="preview-grid">
         <img src="./assets/preview-jjk.jpg" alt="Jujutsu Kaisen style lockscreen preview" />
@@ -195,8 +258,21 @@
         <img src="./assets/preview-kny.jpg" alt="Demon Slayer style lockscreen preview" />
         <img src="./assets/preview-nar.jpg" alt="Naruto style lockscreen preview" />
       </div>
-      <a class="btn btn-accent" id="wallpaperBtn" href="mailto:moarman156.a@gmail.com?subject=InkZAYUKI%20Wallpaper%20Pack%20Vol.%201" rel="noopener noreferrer">Get Wallpaper Pack Vol. 1</a>
-      <p class="note" id="storeStatus"></p>
+      <a class="btn btn-dark store-cta" data-pack="vol1" data-subject="InkZAYUKI Wallpaper Pack Vol. 1" href="mailto:moarman156.a@gmail.com?subject=InkZAYUKI%20Wallpaper%20Pack%20Vol.%201" rel="noopener noreferrer">Get Wallpaper Pack Vol. 1</a>
+      <p class="note store-note"></p>
+    </section>
+
+    <div class="section-title">For Anime Shorts Creators</div>
+    <section class="card">
+      <div class="drop-head">
+        <h2>Faceless Anime Shorts Script &amp; Prompt Kit</h2>
+        <span class="price-pill">&#8377;299 &middot; $9 &middot; 41 Episodes</span>
+      </div>
+      <p class="desc">
+        41 real anime Shorts script breakdowns, breath-mark caption splits, YouTube SEO templates across 4 series, AI key-art/lockscreen prompt formulas &amp; our 2-day publishing checklist.
+      </p>
+      <a class="btn btn-dark store-cta" data-pack="vol5" data-subject="Faceless Anime Shorts Creator Kit" href="mailto:moarman156.a@gmail.com?subject=Faceless%20Anime%20Shorts%20Creator%20Kit" rel="noopener noreferrer">Get Creator Script &amp; Prompt Kit</a>
+      <p class="note store-note"></p>
     </section>
 
     <div class="section-title">Binge All 4 Lore Playlists</div>
@@ -253,21 +329,32 @@
   </div>
 
   <script>
-    // Single-spot monetization config — paste your Gumroad/Ko-fi URL & Amazon Associates tag anytime:
+    // Single-spot monetization config — paste your Topmate / Gumroad URLs & Amazon tag anytime:
     const LINKS_CONFIG = {
-      wallpaperStoreUrl: "", // e.g. "https://inkzayuki.gumroad.com/l/anime-wallpapers-vol1"
+      topmateStoreUrl: "", // e.g. "https://topmate.io/inkzayuki" once files are uploaded & Visible
+      gumroadStoreUrl: "", // optional global Gumroad URL
+      productUrls: {
+        vol1: "",
+        vol2: "",
+        vol3: "",
+        vol4: "",
+        vol5: "",
+      },
       amazonTag: "", // e.g. "inkzayuki-20"
     };
 
-    const wpBtn = document.getElementById('wallpaperBtn');
-    const storeStatus = document.getElementById('storeStatus');
-    if (LINKS_CONFIG.wallpaperStoreUrl) {
-      wpBtn.href = LINKS_CONFIG.wallpaperStoreUrl;
-      wpBtn.textContent = 'Download Wallpaper Pack Vol. 1';
-      storeStatus.textContent = 'Instant digital download (Desktop 1920x1080 + Mobile 1080x1920 PNGs).';
-    } else {
-      storeStatus.textContent = 'Direct store checkout link launching soon — email/DM for early pack access.';
-    }
+    const fallbackStore = LINKS_CONFIG.topmateStoreUrl || LINKS_CONFIG.gumroadStoreUrl;
+    document.querySelectorAll('.store-cta').forEach((btn) => {
+      const key = btn.getAttribute('data-pack');
+      const liveUrl = (LINKS_CONFIG.productUrls && LINKS_CONFIG.productUrls[key]) || fallbackStore;
+      const noteEl = btn.parentElement.querySelector('.store-note');
+      if (liveUrl) {
+        btn.href = liveUrl;
+        if (noteEl) noteEl.textContent = 'Instant digital download — India UPI & worldwide cards accepted.';
+      } else if (noteEl) {
+        noteEl.textContent = 'Store checkout launching soon on Topmate (India UPI + worldwide cards) — tap for early access.';
+      }
+    });
 
     const gearItems = [
       { title: 'Jujutsu Kaisen Manga Series', sub: 'Explore original manga volumes on Amazon', q: 'Jujutsu+Kaisen+Manga+Box+Set' },
